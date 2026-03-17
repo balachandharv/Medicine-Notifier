@@ -1,0 +1,268 @@
+/* ==========================================
+   Reports Page
+   ========================================== */
+
+.reports-page {
+  padding-bottom: 100px;
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.reports-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 16px 20px;
+  background: white;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.report-tab {
+  flex: 1;
+  padding: 10px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  transition: all var(--transition-fast);
+  color: var(--text-secondary);
+  background: transparent;
+}
+
+.report-tab.active {
+  background: var(--primary);
+  color: white;
+}
+
+.report-tab:hover:not(.active) {
+  background: var(--primary-50);
+}
+
+/* Adherence Card */
+.adherence-card {
+  background: linear-gradient(135deg, var(--primary), #1E40AF);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  margin: 16px 20px;
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.adherence-card::before {
+  content: '';
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 120px;
+  height: 120px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+}
+
+.adherence-label {
+  font-size: 13px;
+  font-weight: 600;
+  opacity: 0.8;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.adherence-value {
+  font-size: 56px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.adherence-suffix {
+  font-size: 24px;
+  font-weight: 700;
+  opacity: 0.7;
+}
+
+.adherence-change {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 10px;
+  padding: 4px 12px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Chart container */
+.chart-card {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin: 0 20px 16px;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-xs);
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.chart-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.chart-subtitle {
+  font-size: 12px;
+  color: var(--text-tertiary);
+}
+
+.chart-wrapper {
+  height: 220px;
+  position: relative;
+}
+
+/* Medicine breakdown */
+.breakdown-list {
+  padding: 0 20px;
+}
+
+.breakdown-item {
+  background: white;
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-xs);
+}
+
+.breakdown-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.breakdown-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.breakdown-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.breakdown-meta {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-top: 2px;
+}
+
+.breakdown-progress-bar {
+  height: 6px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-full);
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.breakdown-progress-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width var(--transition-slow);
+}
+
+.breakdown-rate {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text-primary);
+  flex-shrink: 0;
+}
+
+/* Refill section */
+.refill-section {
+  padding: 0 20px;
+}
+
+.refill-card {
+  background: white;
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-xs);
+}
+
+.refill-card.urgent {
+  border-left: 4px solid var(--danger);
+}
+
+.refill-card.warning {
+  border-left: 4px solid var(--warning);
+}
+
+.refill-card.good {
+  border-left: 4px solid var(--secondary);
+}
+
+.refill-stock {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.refill-days {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.refill-days.urgent { color: var(--danger); }
+.refill-days.warning { color: var(--warning); }
+.refill-days.good { color: var(--secondary); }
+
+.refill-days-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+}
+
+/* Download button */
+.download-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: calc(100% - 40px);
+  margin: 20px auto;
+  padding: 16px;
+  background: white;
+  color: var(--primary);
+  border: 2px solid var(--primary-200);
+  border-radius: var(--radius-lg);
+  font-size: 15px;
+  font-weight: 700;
+  transition: all var(--transition-fast);
+}
+
+.download-btn:hover {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
